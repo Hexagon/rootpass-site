@@ -1,0 +1,3 @@
+_site/
+# Clone of rootcard/rootpass, made by scripts/upstream.sh
+/.upstream/
