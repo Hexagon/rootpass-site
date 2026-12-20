@@ -1,15 +1,18 @@
 ---
 title: "Overview"
 nav_order: 0
+description: "Free, open-source, end-to-end encrypted password manager for Chrome, Edge and Android. Unlock with rootcard or a master password; sync is optional and self-hostable."
+metas:
+  title: "rootpass: open-source end-to-end encrypted password manager"
 ---
 
 # rootpass
 
 <img class="hero-icon" src="/assets/rootpass.png" width="96" height="96" alt="rootpass icon">
 
-<p class="lead">An end-to-end encrypted password manager, unlocked with your <a href="https://github.com/rootcard/rootcard">rootcard</a> identity or a master password. For Chrome, Edge and Android, with an optional sync server that only ever sees ciphertext.</p>
+<p class="lead">An end-to-end encrypted password manager, unlocked with your <a href="https://github.com/rootcard/rootcard">rootcard</a> identity or a master password. For Chrome, Edge and Android, with an optional sync server that only ever sees ciphertext. Free and open source; use the official server or <a href="/guide/server/">run your own</a>.</p>
 
-<p class="links"><a href="/install/">Install</a> <a href="/guide/">Guide</a> <a href="/security/">Security</a> <a href="https://github.com/rootcard/rootpass">Source code</a></p>
+<p class="links"><a href="/install/">Install</a> <a href="/guide/">Guide</a> <a href="/security/">Security</a> <a href="/compare/">Compared</a> <a href="https://github.com/rootcard/rootpass">Source code</a></p>
 
 > [!WARNING]
 > **Not yet reviewed.** rootpass works end to end, but nobody outside the project has reviewed its design or code yet.
@@ -51,4 +54,4 @@ Sharing, secure links, attachments, passkeys and a breach check come later; the 
 |---|---|---|---|
 | Browser extension | Chrome and Edge (Manifest V3) | Passkey (WebAuthn PRF) | [Install](/install/#browser-extension) |
 | Android app | Android 11 or later | Biometrics or screen lock (Keystore) | [Install](/install/#android) |
-| Sync server `rootpassd` | Linux, behind a TLS proxy | n/a | [Sync](/guide/sync/#run-your-own-server) |
+| Sync server `rootpassd` | Linux, behind a TLS proxy | n/a | [Own server](/guide/server/) |

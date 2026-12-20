@@ -1,6 +1,7 @@
 ---
 title: "Security"
 nav_order: 3
+description: "rootpass security in plain words: what it promises, what it does not, and its review status, with links to the spec and threat model."
 ---
 
 # Security
