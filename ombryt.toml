@@ -1,0 +1,18 @@
+# rootpass.56k.guru: markdown in src/ on ombryt's built-in docs theme (https://ombryt.56k.guru).
+# Build with `ombryt build --strict`; .github/workflows/pages.yml does that and deploys main to GitHub Pages.
+
+[site]
+url = "https://rootpass.56k.guru"
+title = "rootpass"
+description = "End-to-end encrypted password manager unlocked with your rootcard identity or a master password"
+language = "en"
+author = { name = "Hexagon", url = "https://github.com/Hexagon" }
+
+[build]
+src = "src"
+out = "_site"
+theme = "docs"
+strict_links = true
+
+[metas]
+image = "/assets/rootpass.png"

@@ -1,0 +1,65 @@
+---
+title: "Install"
+nav_order: 1
+---
+
+# Install
+
+> [!WARNING]
+> rootpass is a pre-release that nobody outside the project has reviewed yet. Use test data, or keep another copy of
+> every password you put in it, until the [external review](/security/#review-status) is done.
+
+Every release is on the repository's [Releases](https://github.com/rootcard/rootpass/releases) page, with the
+browser extension, the Android app and a `SHA256SUMS` file. The release notes say what changed.
+
+## Browser extension
+
+rootpass runs in Chrome and Edge (Manifest V3).
+
+**From the Chrome Web Store.** Install
+[rootpass](https://chromewebstore.google.com/detail/rootpass/acopaaadbgidpgfkfaneiiplmgnmlbnb) and it updates itself.
+In Edge, allow extensions from other stores when Edge asks. The store can be a few days behind the newest release
+while a version is in review.
+
+**From a release.** Download `rootpass-extension-<version>.zip` from the newest
+[release](https://github.com/rootcard/rootpass/releases) and unzip it. Open `chrome://extensions` (or
+`edge://extensions`), turn on *Developer mode*, choose *Load unpacked* and pick the folder. The release build has the
+same extension ID as the store version (`acopaaadbgidpgfkfaneiiplmgnmlbnb`), so either one updates the other in place.
+A build from before 0.3.0 had another ID: remove it and [join again as a device](/guide/devices/) after an export, or
+with your [emergency kit](/guide/backup/) at hand.
+
+Then open rootpass from the toolbar and [set it up](/guide/).
+
+## Android
+
+rootpass runs on Android 11 or later.
+
+1. Download `rootpass-<version>.apk` from the newest [release](https://github.com/rootcard/rootpass/releases) on the
+   phone, open it and allow installs from your browser or file manager when Android asks.
+2. Open rootpass and [set it up](/guide/), or add the phone to a vault you already have
+   ([Devices](/guide/devices/)).
+3. Turn on [autofill](/guide/autofill/#android).
+
+Releases are signed with the rootpass release key; its certificate's SHA-256 starts with `86:D2:D3:6B`. A newer
+release installs over an older one and keeps your data.
+
+## Check a download
+
+The `SHA256SUMS` file in each release holds the SHA-256 of every file in it. In the folder you downloaded to:
+
+```sh
+sha256sum --check --ignore-missing SHA256SUMS
+```
+
+## Test builds
+
+Builds of every change to `main` come from CI, before they are released: open the newest successful run under
+[Actions → CI](https://github.com/rootcard/rootpass/actions/workflows/ci.yml) and download the artifact
+`rootpass-extension` or `rootpass-android-release`. They are for testing changes, not for daily use.
+
+## Build it yourself
+
+The repository's [AGENTS.md](https://github.com/rootcard/rootpass/blob/main/AGENTS.md) lists the commands that build
+and test every part, and [docs/ANDROID.md](https://github.com/rootcard/rootpass/blob/main/docs/ANDROID.md) what the
+Android build needs. The Rust core is on crates.io as [`rootpass`](https://crates.io/crates/rootpass) and the server as
+[`rootpass-server`](https://crates.io/crates/rootpass-server).

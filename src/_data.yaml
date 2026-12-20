@@ -1,0 +1,21 @@
+# Data for every page. Pages are placed in the sidebar by their front matter: title, nav_order, and parent (the title
+# of the page they are under). nav_title is a shorter label for the sidebar and the previous/next links.
+hide_title: true    # every page starts with its own "# Heading"
+top_links:
+  - title: Install
+    url: /install/
+  - title: Guide
+    url: /guide/
+  - title: Security
+    url: /security/
+  - title: GitHub
+    url: https://github.com/rootcard/rootpass
+nav_links:
+  - title: rootpass (code, spec, threat model)
+    url: https://github.com/rootcard/rootpass
+  - title: Releases
+    url: https://github.com/rootcard/rootpass/releases
+  - title: rootcard
+    url: https://github.com/rootcard/rootcard
+  - title: rootpass-site (this site)
+    url: https://github.com/hexagon/rootpass-site
