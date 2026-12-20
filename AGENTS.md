@@ -53,7 +53,9 @@ Rules for the site:
 | `src/guide/sync.md` | SPEC §11 (SRV-16, §11.5), `docs/DEPLOYING.md`, CLI-8 |
 | `src/guide/autofill.md` | SPEC §13 (CLI-4, CLI-5, CLI-9 to CLI-11), ITM-4, `docs/ANDROID.md` |
 | `src/guide/backup.md` | SPEC §5, §8.3, §12 |
+| `src/guide/server.md` | `docs/DEPLOYING.md` (what it takes, not the settings), SPEC §11, issue #100 |
 | `src/security.md` | `docs/THREAT_MODEL.md` §1 (goals, non-goals), SPEC §2, `SECURITY.md`, `docs/REVIEW.md`, issue #4 |
+| `src/compare.md` | `README.md`, `docs/FEATURES.md` (what is missing, summary only), the issues; no claims about other products' prices or plans |
 | `src/contributing.md` | `AGENTS.md`, `docs/TRIAGE.md` |
 | `src/favicon.svg`, `src/assets/rootpass.png` | `docs/assets/icon.svg`, `apps/extension/icons/icon-128.png` |
 

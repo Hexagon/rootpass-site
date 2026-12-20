@@ -2,6 +2,7 @@
 title: "Devices"
 nav_order: 2
 parent: "Guide"
+description: "Add, list and remove devices in rootpass; removing a lost device gives the vault a new key."
 ---
 
 # Devices
@@ -24,7 +25,8 @@ Devices without a sync server are added from an [export file](/guide/backup/) wi
 
 ## List devices
 
-The device list shows every device with the date it was added. Devices with a weaker authenticator are marked.
+The device list shows every device with the date it was added. Devices with a weaker authenticator are marked. With a
+sync server, it also shows when each device last signed in there, which helps to find a lost or unused one.
 
 ## Remove a device
 

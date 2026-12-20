@@ -2,6 +2,7 @@
 title: "Sync"
 nav_order: 3
 parent: "Guide"
+description: "Sync rootpass between devices: only on one device, directly between devices, or through a sync server that only sees ciphertext."
 ---
 
 # Sync
@@ -14,9 +15,13 @@ Your vault is always kept, encrypted, on each device, and works offline. How dev
 | **Direct** | No vault. The server only introduces your devices; they sync with each other over an encrypted WebRTC connection while both are unlocked | Keeping no copy on any server |
 | **Server copy** (default with a server) | An encrypted copy of your vault, which it cannot read | Devices that are rarely unlocked at the same time; recovery with the kit without an export file |
 
-You choose under **Sync**. Switching from a server copy to direct deletes the server's copy first; switching back
-uploads it again. When two devices change the same item, the later change wins and the other is kept as a visibly
-marked conflict copy until you save or delete it.
+You choose under **Sync**: **Only on this device**, or **Sync with a server** and its address. With a server, the
+checkbox **Keep an encrypted copy of the stores on the server** picks between a server copy (ticked) and direct sync;
+it applies to every device. Clearing the box deletes the server's copy first; ticking it again uploads it. When two
+devices change the same item, the later change wins and the other is kept as a visibly marked conflict copy until you
+save or delete it.
+
+Turning sync off asks whether to keep the server for your other devices or to delete everything on the server.
 
 ## The server only sees ciphertext
 
@@ -26,19 +31,22 @@ metadata such as when you sync and roughly how large your vault is. The
 [threat model](https://github.com/rootcard/rootpass/blob/main/docs/THREAT_MODEL.md) lists what a malicious or broken
 server can and cannot do.
 
-## The test server
+## The official server
 
-`https://pass.56k.guru` is the project's test server and the default in both clients.
-Until the [external review](/security/#review-status), use it with test data only.
-
-A server must allow master-password identities for you to sync one through it; `pass.56k.guru` does.
+`https://pass.56k.guru` is the project's official server and the default in both clients. Anyone can sync through it
+for free, also with a master password; you never need a server of your own. Until the
+[external review](/security/#review-status), use it with test data only.
 
 ## Run your own server
 
-`rootpassd` is a single Rust binary that speaks plain HTTP on a local port behind a TLS proxy and keeps one file per
-identity. Install it with `cargo install rootpass-server`, or build it from the repository. The repository's
-[docs/DEPLOYING.md](https://github.com/rootcard/rootpass/blob/main/docs/DEPLOYING.md) is the guide: the systemd
-service, the proxy, quotas, master-password identities and STUN/TURN servers for direct sync.
+`rootpassd` is a single Rust binary behind a TLS proxy. [Run your own server](/guide/server/) says what it takes.
+
+## Switch to another server
+
+A device syncs with one server at a time. To move, on each device: open **Sync**, turn sync off with *Keep it for my
+other devices*, then choose **Sync with a server** again and type the new address. The first device to arrive uploads
+your vault. To remove your data from the old server, choose *Delete everything on the server* instead on the last
+device you move. A guided move is [issue #100](https://github.com/rootcard/rootpass/issues/100).
 
 ## Details
 

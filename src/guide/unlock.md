@@ -2,6 +2,7 @@
 title: "Unlocking"
 nav_order: 1
 parent: "Guide"
+description: "How rootpass unlocks: a passkey in the browser, biometrics or the screen lock on Android, and when it asks for your password."
 ---
 
 # Unlocking

@@ -3,6 +3,7 @@ title: "Backup and recovery"
 nav_title: "Backup"
 nav_order: 5
 parent: "Guide"
+description: "Back up rootpass with encrypted export files and the emergency kit; import from Bitwarden, Proton Pass, KeePass and browsers."
 ---
 
 # Backup and recovery

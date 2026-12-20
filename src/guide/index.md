@@ -1,6 +1,7 @@
 ---
 title: "Guide"
 nav_order: 2
+description: "Set up rootpass: create a vault with rootcard or a master password, the emergency kit, and the first device."
 ---
 
 # Getting started

@@ -1,6 +1,7 @@
 ---
 title: "Install"
 nav_order: 1
+description: "Install rootpass from the Chrome Web Store or a GitHub release, the Android APK, and check downloads with SHA256SUMS."
 ---
 
 # Install

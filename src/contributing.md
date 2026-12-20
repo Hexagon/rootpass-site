@@ -1,6 +1,7 @@
 ---
 title: "Contributing"
-nav_order: 4
+nav_order: 5
+description: "How rootpass is developed: the two repositories, where to report bugs and vulnerabilities, and how to help."
 ---
 
 # Contributing
