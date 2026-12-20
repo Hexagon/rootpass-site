@@ -14,15 +14,14 @@ repository, and where this page and they differ, the repository is right.
 | [spec/SPEC.md](https://github.com/rootcard/rootpass/blob/main/spec/SPEC.md) | The format and every rule, with stable ids such as `[UNL-3]` |
 | [docs/THREAT_MODEL.md](https://github.com/rootcard/rootpass/blob/main/docs/THREAT_MODEL.md) | Goals, assets, attackers, threats and accepted risks |
 | [docs/DECISIONS.md](https://github.com/rootcard/rootpass/blob/main/docs/DECISIONS.md) | Settled design decisions and known gaps |
-| [docs/REVIEW.md](https://github.com/rootcard/rootpass/blob/main/docs/REVIEW.md) | Guide for the external review |
+| [docs/REVIEW.md](https://github.com/rootcard/rootpass/blob/main/docs/REVIEW.md) | What an external reviewer should check, and the internal reviews |
 | [SECURITY.md](https://github.com/rootcard/rootpass/blob/main/SECURITY.md) | How to report a vulnerability |
 
 ## Review status
 
-rootpass has **not** been reviewed by anyone outside the project. The external review of the spec and the core is
-[issue #4](https://github.com/rootcard/rootpass/issues/4), and it comes before anyone should store a real password.
-Reviews made inside the project are in
-[docs/reviews](https://github.com/rootcard/rootpass/tree/main/docs/reviews); findings not fixed at once are
+rootpass has **not** been reviewed by anyone outside the project; an external review of the spec and the core is
+[issue #4](https://github.com/rootcard/rootpass/issues/4). Internal reviews, for example by Claude Fable, are made
+continuously and published in [docs/reviews](https://github.com/rootcard/rootpass/tree/main/docs/reviews); findings not fixed at once are
 [security issues](https://github.com/rootcard/rootpass/issues?q=is%3Aissue+label%3Asecurity) and entries in the threat
 model.
 

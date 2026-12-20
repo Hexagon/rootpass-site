@@ -7,8 +7,8 @@ description: "Install rootpass from the Chrome Web Store or a GitHub release, th
 # Install
 
 > [!WARNING]
-> rootpass is a pre-release that nobody outside the project has reviewed yet. Use test data, or keep another copy of
-> every password you put in it, until the [external review](/security/#review-status) is done.
+> rootpass is a pre-release that nobody outside the project has reviewed ([review status](/security/#review-status)).
+> Use test data, or keep another copy of every password you put in it.
 
 Every release is on the repository's [Releases](https://github.com/rootcard/rootpass/releases) page, with the
 browser extension, the Android app and a `SHA256SUMS` file. The release notes say what changed.

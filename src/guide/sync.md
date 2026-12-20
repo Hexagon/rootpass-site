@@ -34,8 +34,8 @@ server can and cannot do.
 ## The official server
 
 `https://pass.56k.guru` is the project's official server and the default in both clients. Anyone can sync through it
-for free, also with a master password; you never need a server of your own. Until the
-[external review](/security/#review-status), use it with test data only.
+for free, also with a master password; you never need a server of your own. rootpass is not
+[externally reviewed](/security/#review-status): use it with test data only.
 
 ## Run your own server
 
