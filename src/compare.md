@@ -23,7 +23,7 @@ encrypted on your devices, fills them in, and syncs them. Where it differs:
 
 ## What it does not have yet
 
-- **No external review yet.** Until the [review](/security/#review-status) is done, use test data only.
+- **No external review.** Only [internal reviews](/security/#review-status) so far: use test data only.
 - **Chrome, Edge and Android only.** There is no app for iOS, macOS, Windows or Linux, and no Firefox or Safari
   extension.
 - **No sharing, attachments, passkey storage or breach check yet.** They are on the
