@@ -37,8 +37,9 @@ Rules for the site:
    match the repository at the synced commit in `upstream.json`, and be checked at every sync.
 4. **Nothing on the site is a commitment** beyond what the repository says. Roadmap items link the issue; review
    status follows issue #4 and `docs/REVIEW.md`.
-5. **No trackers, analytics or third-party scripts.** rootpass is a privacy product; the site loads nothing from other
-   origins.
+5. **No third-party scripts except the owner's analytics.** rootpass is a privacy product; the site loads nothing from
+   other origins except the WebPulse Analytics script in `src/_includes/head.html` (the owner's decision). Add no
+   other trackers, analytics or third-party scripts.
 
 ## Where the repository shows up on the site
 
