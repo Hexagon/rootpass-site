@@ -98,7 +98,7 @@ scripts/upstream.sh          # what changed in rootcard/rootpass since last sync
 
 ## Publishing
 
-`.github/workflows/pages.yml` installs ombryt with the `Hexagon/ombryt@v0` action and builds on pull requests and on
+`.github/workflows/pages.yml` installs ombryt with the `Hexagon/ombryt` action (v0; every action is pinned to a commit SHA) and builds on pull requests and on
 every push; only pushes to `main` (or a manual run on `main`) deploy to GitHub Pages. Merging to `main` is publishing.
 The custom domain `rootpass.56k.guru` is set in the repository's Pages settings (a deploy from Actions does not read a
 `CNAME` file), and DNS has A records for GitHub Pages.
