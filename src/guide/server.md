@@ -29,4 +29,4 @@ the systemd service, every setting, the proxy, quotas and the checks after a dep
 
 In the client, open **Sync**, choose **Sync with a server** and type your server's address. Each device registers
 once; with rootcard it asks for your rootcard password for that. To move a vault you already sync elsewhere, see
-[Switch to another server](/guide/sync/#switch-to-another-server).
+[Move to another server](/guide/sync/#move-to-another-server).

@@ -41,12 +41,16 @@ for free, also with a master password; you never need a server of your own. root
 
 `rootpassd` is a single Rust binary behind a TLS proxy. [Run your own server](/guide/server/) says what it takes.
 
-## Switch to another server
+## Move to another server
 
-A device syncs with one server at a time. To move, on each device: open **Sync**, turn sync off with *Keep it for my
-other devices*, then choose **Sync with a server** again and type the new address. The first device to arrive uploads
-your vault. To remove your data from the old server, choose *Delete everything on the server* instead on the last
-device you move. A guided move is [issue #100](https://github.com/rootcard/rootpass/issues/100).
+A device syncs with one server at a time. To move, open **Sync** on a device and choose **Move to another server**,
+type the new address and choose **Move**. rootpass first brings the device up to date, then copies your vault to the
+new server and keeps your choice of a server copy or direct sync. Nothing changes on the device until the new server
+holds the same vault.
+
+Each device moves by itself, the same way. On the last device, tick **This is my last device: delete everything on the
+old server**, so that the old server keeps nothing. With rootcard, the deletion needs your rootcard password, and so
+does the new server if it does not know the device yet.
 
 ## Details
 
