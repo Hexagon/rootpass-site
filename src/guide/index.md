@@ -23,8 +23,11 @@ new rootpass, and cannot be changed later; further devices use what the first on
 | Emergency kit | The kit and your rootcard identity together open everything | The kit and the master password together open everything: never keep them in the same place |
 
 Moving from one to the other means a new rootpass: export from the old one and import into the new one
-([Backup and recovery](/guide/backup/)). A master password cannot be changed yet
-([#57](https://github.com/rootcard/rootpass/issues/57)).
+([Backup and recovery](/guide/backup/)).
+
+A master password can be changed under **Settings → Advanced settings → Change the master password**. You get a new
+emergency kit at the same time, and the old kit stops working. Your other devices keep working and ask for the new
+password the next time you unlock them.
 
 ## Set up the first device
 

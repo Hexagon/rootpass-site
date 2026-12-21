@@ -8,7 +8,9 @@ description: "Autofill logins, cards, identities and one-time codes with rootpas
 # Autofill
 
 rootpass fills logins only into the address they were saved for, and only after you ask it to. A login can hold up to
-32 addresses. `www.example.com` and `example.com` count as different addresses: add both if a site uses both.
+32 addresses. `www.example.com` and `example.com` count as different addresses: add both if a site uses both, or write
+the address as `*.example.com` to fill on every https address of that site. Use that only for sites you trust as a
+whole: it also fills on parts of the site you never signed in to.
 
 ## Browser extension
 

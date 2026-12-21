@@ -32,7 +32,9 @@ model.
   and your emergency kit. Not the rootcard home, not another rootcard application, not someone who knows your
   password, not the sync server and not a thief of one locked device can open it alone.
 - **Only ciphertext leaves your devices.** The server, export files and backups hold encrypted data, padded to size
-  classes, and public keys.
+  classes, and public keys. The one exception is the breach check, and only when you start it: it sends the first 5
+  characters of a SHA-1 hash of each password to Have I Been Pwned, never the password or the full hash
+  ([BRE-1 to BRE-3](https://github.com/rootcard/rootpass/blob/main/spec/SPEC.md#132-breach-check)).
 - **Changes cannot be forged or rolled back unnoticed.** Every version of a vault is signed with a key only its
   devices hold, and chained to the one before.
 - **Autofill resists phishing.** A login is filled only into the address it was saved for, after you ask.
