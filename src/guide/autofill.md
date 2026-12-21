@@ -25,7 +25,8 @@ rootpass fills logins only into the address they were saved for, and only after 
    the system service directly.
 
 rootpass then offers your logins, cards, identities and one-time codes in apps and in the browser. In other apps a
-login is offered only when the app is verified for the site (Digital Asset Links). When you sign in with a new password,
+login is offered only when the app is verified for the site (Digital Asset Links), and cards and identities only through
+rootpass's own picker, which names the app. When you sign in with a new password,
 Android asks whether to save it in rootpass.
 
 ## Copying
