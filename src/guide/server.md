@@ -3,14 +3,13 @@ title: "Run your own server"
 nav_title: "Own server"
 nav_order: 6
 parent: "Guide"
-description: "Self-host the rootpass sync server rootpassd: one Rust binary behind a TLS proxy that only stores ciphertext. Optional; the official server is free."
+description: "Self-host the rootpass sync server rootpassd: one Rust binary behind a TLS proxy that only stores ciphertext. Optional: rootpass also works without a server."
 ---
 
 # Run your own server
 
-You do not need a server of your own: the [official server](/guide/sync/#the-official-server) `https://pass.56k.guru`
-is free for anyone and the default in both clients. Run your own when you want the encrypted data and the metadata
-(when you sync, how large your vault is) on a machine you control.
+rootpass works without a server, on one device. To sync several devices you need one, and with your own the encrypted
+data and the metadata (when you sync, how large your vault is) stay on a machine you control.
 
 ## What it takes
 

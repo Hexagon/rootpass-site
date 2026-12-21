@@ -31,15 +31,12 @@ metadata such as when you sync and roughly how large your vault is. The
 [threat model](https://github.com/rootcard/rootpass/blob/main/docs/THREAT_MODEL.md) lists what a malicious or broken
 server can and cannot do.
 
-## The official server
+## Choose a server
 
-`https://pass.56k.guru` is the project's official server and the default in both clients. Anyone can sync through it
-for free, also with a master password; you never need a server of your own. rootpass is not
+Neither client comes with a server: you type the address of the one you want to use.
+[Run your own server](/guide/server/) says what it takes. If somebody else runs it, they cannot read your vault, but
+they see the metadata above, and you depend on them to keep the server up. rootpass is not
 [externally reviewed](/security/#review-status): use it with test data only.
-
-## Run your own server
-
-`rootpassd` is a single Rust binary behind a TLS proxy. [Run your own server](/guide/server/) says what it takes.
 
 ## Move to another server
 
