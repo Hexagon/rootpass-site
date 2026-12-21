@@ -56,6 +56,7 @@ Rules for the site:
 | `src/guide/server.md` | `docs/DEPLOYING.md` (what it takes, not the settings), SPEC §11, CLI-14 |
 | `src/security.md` | `docs/THREAT_MODEL.md` §1 (goals, non-goals), SPEC §2, `SECURITY.md`, `docs/REVIEW.md`, issue #4 |
 | `src/compare.md` | `README.md`, `docs/FEATURES.md` (what is missing, summary only), the issues; no claims about other products' prices or plans |
+| `src/privacy.md` | What the clients do: SPEC §11 (SRV-1, SRV-10, SRV-24), §13 (CLI-9), BRE-1 to BRE-3, `apps/extension/manifest.json`, `apps/android/app/src/main/AndroidManifest.xml`. The stores and both clients link to it: keep the URL, and change the page before a client starts sending something new |
 | `src/contributing.md` | `AGENTS.md`, `docs/TRIAGE.md` |
 | `src/favicon.svg`, `src/assets/rootpass.png` | `docs/assets/icon.svg`, `apps/extension/icons/icon-128.png` |
 

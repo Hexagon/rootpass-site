@@ -34,7 +34,8 @@ password the next time you unlock them.
 1. [Install](/install/) the extension or the Android app and open it.
 2. Choose the first half (above) and sign in, or type your master password twice.
 3. Name the device and choose **Start a new rootpass**.
-4. Choose whether to use a sync server; see [Sync](/guide/sync/). The default server is `https://pass.56k.guru`.
+4. Choose whether to use a sync server; see [Sync](/guide/sync/). You type the address of the
+   server you choose; none is preset.
 5. The device asks for its own authenticator: a passkey in the browser, or biometrics or the screen lock on Android.
    This is the second half of the key, and it never leaves the device.
 6. Save your **emergency kit**. It is shown once. With rootcard you retype two of its groups to show it is saved;
