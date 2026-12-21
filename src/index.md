@@ -38,14 +38,14 @@ metas:
 
 Logins (with several addresses each), notes, cards, identities, SSH keys and PKI keys with certificates. Autofill of
 logins, cards, identities and one-time codes; one-time codes (TOTP); a password generator; password health (weak,
-reused and old passwords); folders; import from Bitwarden, Proton Pass, KeePassXC, KeePass, Chrome, Edge and Firefox;
+reused and old passwords, and a breach check you start yourself); folders; import from Bitwarden, Proton Pass, KeePassXC, KeePass, Chrome, Edge and Firefox;
 encrypted export, and unencrypted export to Bitwarden JSON or CSV.
 
 Both clients have the same features, except where a platform has no use for one. The repository's
 [feature matrix](https://github.com/rootcard/rootpass/blob/main/docs/FEATURES.md) lists, feature by feature, what the
 extension and the Android app offer and what is still missing.
 
-Sharing, secure links, attachments, passkeys and a breach check come later; the roadmap is the
+Sharing, secure links, attachments and passkeys come later; the roadmap is the
 [issue list](https://github.com/rootcard/rootpass/issues).
 
 ## Clients
