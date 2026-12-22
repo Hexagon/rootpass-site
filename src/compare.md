@@ -12,8 +12,8 @@ encrypted on your devices, fills them in, and syncs them. Where it differs:
 
 - **Free and open source.** No plan, no account with us, no payment. The code is under MIT or Apache-2.0, at your
   choice, and anyone can [read it](https://github.com/rootcard/rootpass).
-- **No single party can open your vault.** The key needs something you know (your rootcard identity or a master
-  password) together with a device you hold. A stolen master password alone opens nothing. See
+- **No single party can open your vault.** The key needs something you know (a master password or your rootcard
+  identity) together with a device you hold. A stolen master password alone opens nothing. See
   [Unlocking](/guide/unlock/).
 - **Sync is optional, and the server is yours to choose.** Use one device only, let your devices sync directly with
   each other, or keep an encrypted copy on a server you choose, such as [your own](/guide/server/). The server only ever sees ciphertext.

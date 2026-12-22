@@ -13,7 +13,8 @@ rootpass is already unlocked; removing one locks it out of everything written af
 ## Add a device
 
 1. On the new device, set up rootpass with the same rootcard identity, or with the account id and master password of
-   your rootpass. Choose **Add this browser to my rootpass on another device** (on Android: **Add this phone**).
+   your rootpass. Choose **Add this browser to my rootpass on another device** (on Android: **Add this phone**) and type
+   the address of the sync server your other devices use: the new device finds your rootpass there.
 2. The new device shows a code, and on Android also a QR code. The code works once and for 10 minutes.
 3. On a device where rootpass is unlocked, open **Sync → Add a device** in the extension, or **Settings → Add a
    device** on Android, and type the code or scan the QR code.

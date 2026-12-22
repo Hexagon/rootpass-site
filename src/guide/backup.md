@@ -25,9 +25,11 @@ new key, and the old kit stops working for anything written afterwards.
 
 ## Recover after losing every device
 
-1. Install rootpass on a new device and sign in as usual.
-2. Choose **Recover with my emergency kit** and type the kit.
-3. rootpass takes your vault from the sync server, or, if you use direct sync or no server, from an export file.
+1. Install rootpass on a new device and choose **Recover with my emergency kit** (on Android: **Recover with the
+   emergency kit**).
+2. Choose what opens your rootpass, a master password (with the account id from the kit) or rootcard, and type the kit.
+3. Give the sync server that holds your vault or, if you use direct sync or no server, an export file. rootpass recovers
+   every store it can and says how many it could not.
 4. Remove the lost devices under [Devices](/guide/devices/#remove-a-device) at once.
 
 ## Export

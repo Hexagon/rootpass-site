@@ -1,7 +1,7 @@
 ---
 title: "Overview"
 nav_order: 0
-description: "Free, open-source, end-to-end encrypted password manager for Chrome, Edge and Android. Unlock with rootcard or a master password; sync is optional and self-hostable."
+description: "Free, open-source, end-to-end encrypted password manager for Chrome, Edge and Android. Unlock with a master password or rootcard; sync is optional and self-hostable."
 metas:
   title: "rootpass: open-source end-to-end encrypted password manager"
 ---
@@ -10,7 +10,7 @@ metas:
 
 <img class="hero-icon" src="/assets/rootpass.png" width="96" height="96" alt="rootpass icon">
 
-<p class="lead">An end-to-end encrypted password manager, unlocked with your <a href="https://github.com/rootcard/rootcard">rootcard</a> identity or a master password. For Chrome, Edge and Android, with an optional sync server that only ever sees ciphertext. Free and open source; use the official server or <a href="/guide/server/">run your own</a>.</p>
+<p class="lead">An end-to-end encrypted password manager, unlocked with a master password or your <a href="https://github.com/rootcard/rootcard">rootcard</a> identity. For Chrome, Edge and Android, with an optional sync server that only ever sees ciphertext. Free and open source; no server is needed on one device, and you can <a href="/guide/server/">run your own</a>.</p>
 
 <p class="links"><a href="/install/">Install</a> <a href="/guide/">Guide</a> <a href="/security/">Security</a> <a href="/compare/">Compared</a> <a href="https://github.com/rootcard/rootpass">Source code</a></p>
 
@@ -24,7 +24,7 @@ metas:
 ![Something you know (a master password or your rootcard identity) gives half 1, a device you hold (a passkey in the browser, Android Keystore with biometrics) gives half 2; only both together open the rootpass vault. The emergency kit can replace half 2. Sync: local only with an encrypted export file, direct sync over WebRTC, or sync via rootpassd, which sees only ciphertext.](/assets/how-it-works.png)
 
 - **Two halves.** Your vault opens only with something you know together with a device you hold. The first half
-  comes from your rootcard identity, behind your rootcard password, or from a master password. The second half comes
+  comes from a master password, or from your rootcard identity, behind your rootcard password. The second half comes
   from the device: a passkey in the browser, or the Android Keystore behind biometrics or the screen lock. Neither half
   opens anything on its own. See [Unlocking](/guide/unlock/).
 - **Local first.** Everything is encrypted on each device and works offline.
@@ -38,7 +38,7 @@ metas:
 
 Logins (with several addresses each), notes, cards, identities, SSH keys and PKI keys with certificates. Autofill of
 logins, cards, identities and one-time codes; one-time codes (TOTP); a password generator; password health (weak,
-reused and old passwords, and a breach check you start yourself); folders; import from Bitwarden, Proton Pass, KeePassXC, KeePass, Chrome, Edge and Firefox;
+reused and old passwords, and a breach check you start yourself); folders; several stores, each with its own items; import from Bitwarden, Proton Pass, KeePassXC, KeePass, Chrome, Edge and Firefox;
 encrypted export, and unencrypted export to Bitwarden JSON or CSV.
 
 Both clients have the same features, except where a platform has no use for one. The repository's

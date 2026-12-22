@@ -19,7 +19,8 @@ data and the metadata (when you sync, how large your vault is) stay on a machine
 - Optionally a STUN/TURN server, so that [direct sync](/guide/sync/) also works between different networks.
 
 `rootpassd` keeps one file per identity and needs no database. Master-password identities are off by default and
-must be allowed on the server before they can sync through it.
+must be allowed on the server before they can sync through it (`ROOTPASSD_PASSWORD_ACCOUNTS`). The clients preselect a
+master password, so you probably want this on. If anyone can reach the server, also set limits for the whole server.
 
 The repository's [docs/DEPLOYING.md](https://github.com/rootcard/rootpass/blob/main/docs/DEPLOYING.md) is the guide:
 the systemd service, every setting, the proxy, quotas and the checks after a deploy.
