@@ -1,7 +1,7 @@
 ---
 title: "Guide"
 nav_order: 2
-description: "Set up rootpass: create a vault with rootcard or a master password, the emergency kit, and the first device."
+description: "Set up rootpass: create a vault with a master password or rootcard, the emergency kit, and the first device."
 ---
 
 # Getting started
@@ -12,15 +12,16 @@ links there.
 
 ## Choose the first half of your key
 
-When you set up the first device, rootpass asks where the first half of the key comes from. This is chosen once, for a
+When you set up the first device, rootpass asks where the first half of the key comes from. A master password is
+preselected; the rootcard fields appear when you pick rootcard. This is chosen once, for a
 new rootpass, and cannot be changed later; further devices use what the first one chose.
 
-| | rootcard identity (recommended) | Master password |
+| | Master password | rootcard identity |
 |---|---|---|
-| What you type | Your rootcard host, handle and rootcard password | A master password of at least 12 characters, twice |
-| Where the half lives | In your rootcard vault, read with your rootcard password | Nowhere: it is derived from the password (Argon2id) on the device |
-| If you forget it | rootcard's own recovery card brings the identity back | Nobody can reset it. Lose it and your devices, and the vault is gone, kit or not |
-| Emergency kit | The kit and your rootcard identity together open everything | The kit and the master password together open everything: never keep them in the same place |
+| What you type | A master password of at least 12 characters, twice | Your rootcard host, handle and rootcard password |
+| Where the half lives | Nowhere: it is derived from the password (Argon2id) on the device | In your rootcard vault, read with your rootcard password |
+| If you forget it | Nobody can reset it. Lose it and your devices, and the vault is gone, kit or not | rootcard's own recovery card brings the identity back |
+| Emergency kit | The kit and the master password together open everything: never keep them in the same place | The kit and your rootcard identity together open everything |
 
 Moving from one to the other means a new rootpass: export from the old one and import into the new one
 ([Backup and recovery](/guide/backup/)).
@@ -32,10 +33,11 @@ password the next time you unlock them.
 ## Set up the first device
 
 1. [Install](/install/) the extension or the Android app and open it.
-2. Choose the first half (above) and sign in, or type your master password twice.
-3. Name the device and choose **Start a new rootpass**.
-4. Choose whether to use a sync server; see [Sync](/guide/sync/). You type the address of the
-   server you choose; none is preset.
+2. Choose **Start a new rootpass** and the first half (above): type a master password twice, or pick rootcard and sign
+   in.
+3. Choose where your passwords are kept. **Only on this device** is preselected, and you can turn on sync later. With
+   **Sync with a server** you type the address of the server you choose; none is preset. See [Sync](/guide/sync/).
+4. Name the device, or keep the suggested name.
 5. The device asks for its own authenticator: a passkey in the browser, or biometrics or the screen lock on Android.
    This is the second half of the key, and it never leaves the device.
 6. Save your **emergency kit**. It is shown once. With rootcard you retype two of its groups to show it is saved;
@@ -43,6 +45,9 @@ password the next time you unlock them.
    from your rootcard recovery card, or from anything that holds your master password.
 
 Then add your passwords, or [import](/guide/backup/#import) them from another password manager.
+
+Your vault starts with one store. You can add more under **Settings → Stores**, for example to keep work apart from
+private. Every store opens with the same unlock, and your devices, the emergency kit and export files cover them all.
 
 ## Next
 
