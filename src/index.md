@@ -17,7 +17,7 @@ metas:
 > [!WARNING]
 > **Not externally reviewed.** rootpass works end to end, but nobody outside the project has reviewed its design or
 > code. Internal reviews, for example by Claude Fable, are made continuously ([review status](/security/#review-status)).
-> Do not store passwords you cannot afford to lose or leak, and keep an [export file](/guide/backup/).
+> There is no guarantee that everything works, so keep a separate [backup](/guide/backup/) of your passwords.
 
 ## How it works
 

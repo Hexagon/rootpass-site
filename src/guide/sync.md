@@ -36,8 +36,8 @@ server can and cannot do.
 
 Neither client comes with a server: you type the address of the one you want to use.
 [Run your own server](/guide/server/) says what it takes. If somebody else runs it, they cannot read your vault, but
-they see the metadata above, and you depend on them to keep the server up. rootpass is not
-[externally reviewed](/security/#review-status): use it with test data only.
+they see the metadata above, and you depend on them to keep the server up. Keep a separate
+[backup](/guide/backup/).
 
 ## Move to another server
 

@@ -19,8 +19,8 @@ repository, and where this page and they differ, the repository is right.
 
 ## Review status
 
-rootpass has **not** been reviewed by anyone outside the project; an external review of the spec and the core is
-[issue #4](https://github.com/rootcard/rootpass/issues/4). Internal reviews, for example by Claude Fable, are made
+rootpass has **not** been reviewed by anyone outside the project; there is no guarantee that everything works,
+so keep a separate [backup](/guide/backup/). Internal reviews, for example by Claude Fable, are made
 continuously and published in [docs/reviews](https://github.com/rootcard/rootpass/tree/main/docs/reviews); findings not fixed at once are
 [security issues](https://github.com/rootcard/rootpass/issues?q=is%3Aissue+label%3Asecurity) and entries in the threat
 model.

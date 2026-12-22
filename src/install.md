@@ -8,7 +8,7 @@ description: "Install rootpass from the Chrome Web Store or a GitHub release, th
 
 > [!WARNING]
 > rootpass is a pre-release that nobody outside the project has reviewed ([review status](/security/#review-status)).
-> Use test data, or keep another copy of every password you put in it.
+> There is no guarantee that everything works, so keep a separate backup of your passwords.
 
 Every release is on the repository's [Releases](https://github.com/rootcard/rootpass/releases) page, with the
 browser extension, the Android app and a `SHA256SUMS` file. The release notes say what changed.
@@ -52,7 +52,7 @@ The `SHA256SUMS` file in each release holds the SHA-256 of every file in it. In 
 sha256sum --check --ignore-missing SHA256SUMS
 ```
 
-## Test builds
+## Builds from CI
 
 Builds of every change to `main` come from CI, before they are released: open the newest successful run under
 [Actions → CI](https://github.com/rootcard/rootpass/actions/workflows/ci.yml) and download the artifact
