@@ -14,6 +14,12 @@ metas:
 
 <p class="links"><a href="/install/">Install</a> <a href="/guide/">Guide</a> <a href="/security/">Security</a> <a href="/compare/">Compared</a> <a href="https://github.com/rootcard/rootpass">Source code</a></p>
 
+> [!IMPORTANT]
+> **Android testers wanted.** Rootpass is in closed testing on Google Play, and we need testers for at least 14 days.
+> Email the Google account you use in Google Play, and your country, to
+> [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Rootpass%20tester) to be included.
+> Please keep a separate backup of your passwords.
+
 > [!WARNING]
 > **Not externally reviewed.** rootpass works end to end, but nobody outside the project has reviewed its design or
 > code. Internal reviews, for example by Claude Fable, are made continuously ([review status](/security/#review-status)).

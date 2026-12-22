@@ -35,6 +35,12 @@ Then open rootpass from the toolbar and [set it up](/guide/).
 
 rootpass runs on Android 11 or later.
 
+> [!IMPORTANT]
+> **Android testers wanted.** Rootpass is in closed testing on Google Play, and we need testers for at least 14 days.
+> Email the Google account you use in Google Play, and your country, to
+> [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Rootpass%20tester) to be included.
+> Please keep a separate backup of your passwords.
+
 1. Download `rootpass-<version>.apk` from the newest [release](https://github.com/rootcard/rootpass/releases) on the
    phone, open it and allow installs from your browser or file manager when Android asks.
 2. Open rootpass and [set it up](/guide/), or add the phone to a vault you already have
