@@ -36,7 +36,7 @@ new key, and the old kit stops working for anything written afterwards.
 
 - **Encrypted export file.** Holds your whole vault, encrypted as on the devices. rootpass shows how long it has been
   since the last one. Restore it on any device of your rootpass; with the kit it also brings back a vault without any
-  device. Make one regularly while rootpass is unreviewed.
+  device. Make one regularly.
 - **Unencrypted export** to Bitwarden JSON or CSV, for moving to another password manager. rootpass warns you first, and
   with rootcard asks for your rootcard password: the file holds every password in plain text.
 

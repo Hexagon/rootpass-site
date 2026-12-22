@@ -22,7 +22,8 @@ encrypted on your devices, fills them in, and syncs them. Where it differs:
 
 ## What it does not have yet
 
-- **No external review.** Only [internal reviews](/security/#review-status) so far: use test data only.
+- **No external review.** Only [internal reviews](/security/#review-status) so far, and no guarantee that
+  everything works: keep a separate backup of your passwords.
 - **Chrome, Edge and Android only.** There is no app for iOS, macOS, Windows or Linux, and no Firefox or Safari
   extension.
 - **No sharing, attachments or passkey storage yet.** They are on the

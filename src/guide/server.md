@@ -19,7 +19,8 @@ data and the metadata (when you sync, how large your vault is) stay on a machine
 - Optionally a STUN/TURN server, so that [direct sync](/guide/sync/) also works between different networks.
 
 `rootpassd` keeps one file per identity and needs no database. If anyone can reach the server, also set limits for the
-whole server.
+whole server. At a limit it takes nothing that needs more room, but keeps what it holds, and you can raise the limits
+later.
 
 You decide whether the server accepts people who use a master password, a rootcard identity or both. Both are on by
 default, and you can turn off one of them (`ROOTPASSD_PASSWORD_ACCOUNTS=0` or `ROOTPASSD_ROOTCARD_ACCOUNTS=0`). In
