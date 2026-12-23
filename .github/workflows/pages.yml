@@ -37,7 +37,7 @@ jobs:
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
 
       - name: Install ombryt
-        uses: Hexagon/ombryt@aa9b22dd7c8d2819298876e3d75f6aea4f6dc1dd # v0
+        uses: Hexagon/ombryt@0d801a0368c3a078f3b0fb0441c68797432ec6c4 # v0.2.2
 
       - name: Build
         run: ombryt build --strict
