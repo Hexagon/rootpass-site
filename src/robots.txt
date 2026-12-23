@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://rootpass.56k.guru/sitemap.xml

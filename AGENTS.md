@@ -96,13 +96,14 @@ scripts/upstream.sh          # what changed in rootcard/rootpass since last sync
 - Callouts are GitHub alerts: a block quote starting with `> [!NOTE]` or `> [!WARNING]`.
 - The layout is ombryt's `docs` theme. Additions are in `src/_includes/head.html`, `src/_includes/footer.html` and
   `src/assets/rootpass.css`; the icon is `src/favicon.svg`. Files in `src/` that are not Markdown are copied as they
-  are; names starting with `_` are skipped. The build also writes `search.json` and `sitemap.xml`.
+  are; names starting with `_` are skipped. The build also writes `search.json`, `sitemap.xml`,
+  `robots.txt`, `llms.txt` and a Markdown copy of every page. Keep no copies of the theme's own templates or CSS here.
 - Language: English, plain words, short sentences, as in the rootpass repository.
 - `_site/` and `.upstream/` are ignored by git.
 
 ## Publishing
 
-`.github/workflows/pages.yml` installs ombryt with the `Hexagon/ombryt` action (v0; every action is pinned to a commit SHA) and builds on pull requests and on
+`.github/workflows/pages.yml` installs ombryt with the `Hexagon/ombryt` action (every action is pinned to a commit SHA) and builds on pull requests and on
 every push; only pushes to `main` (or a manual run on `main`) deploy to GitHub Pages. Merging to `main` is publishing.
 The custom domain `rootpass.56k.guru` is set in the repository's Pages settings (a deploy from Actions does not read a
 `CNAME` file), and DNS has A records for GitHub Pages.
