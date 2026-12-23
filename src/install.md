@@ -1,7 +1,7 @@
 ---
 title: "Install"
 nav_order: 1
-description: "Install rootpass from the Chrome Web Store or a GitHub release, in Firefox, the Android APK, and check downloads with SHA256SUMS."
+description: "Install rootpass from the Chrome Web Store or a GitHub release, in Firefox, on Android from Google Play (testers) or the APK, and check downloads with SHA256SUMS."
 ---
 
 # Install
@@ -57,8 +57,16 @@ rootpass runs on Android 11 or later.
 > [!IMPORTANT]
 > **Android testers wanted.** Rootpass is in closed testing on Google Play, and we need testers for at least 14 days.
 > Email the Google account you use in Google Play, and your country, to
-> [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Rootpass%20tester) to be included.
+> [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Rootpass%20tester) to be included. Once you are on the list,
+> [join the test on Google Play](https://play.google.com/apps/testing/guru.k56.rootpass) with that account;
+> the link works for listed testers only.
 > Please keep a separate backup of your passwords.
+
+**From Google Play.** For listed testers only, until the closed test is over:
+[join the test](https://play.google.com/apps/testing/guru.k56.rootpass) with the Google account you signed up with, install
+rootpass from the link on that page and continue with step 2 below. Google Play updates it.
+
+**From a release.**
 
 1. Download `rootpass-<version>.apk` from the newest [release](https://github.com/rootcard/rootpass/releases) on the
    phone, open it and allow installs from your browser or file manager when Android asks.
