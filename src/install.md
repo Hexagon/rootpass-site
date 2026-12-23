@@ -1,7 +1,7 @@
 ---
 title: "Install"
 nav_order: 1
-description: "Install rootpass from the Chrome Web Store or a GitHub release, in Firefox, the Android APK, and check downloads with SHA256SUMS."
+description: "Install rootpass from the Chrome Web Store, Firefox Add-ons or a GitHub release, the Android APK, and check downloads with SHA256SUMS."
 ---
 
 # Install
@@ -33,14 +33,10 @@ with your [emergency kit](/guide/backup/) at hand.
 
 ### Firefox
 
-rootpass runs in Firefox 153 or later on the desktop, also ESR. Firefox installs only add-ons that Mozilla has signed,
-and rootpass is not on addons.mozilla.org yet. Until it is, you can load it to try it out:
-
-1. Download `rootpass-firefox-<version>.zip` from the newest [release](https://github.com/rootcard/rootpass/releases)
-   and unzip it.
-2. Open `about:debugging#/runtime/this-firefox`, choose *Load Temporary Add-on* and pick `manifest.json` in the folder.
-
-Firefox removes an add-on loaded this way, and may remove its data, when it closes. Do not let it be your only device.
+rootpass runs in Firefox 153 or later on the desktop, also ESR. Install
+[Rootpass](https://addons.mozilla.org/firefox/addon/rootpass-password-manager/) from Firefox Add-ons and it updates
+itself. The store can be a few days behind the newest release while a version is in review. Other add-ons have similar
+names: ours is by Hexagon.
 
 You need a passkey: Windows Hello, macOS 15 or later, or a security key. On Linux, Firefox supports security keys only.
 Firefox asks for your consent when you first turn on sync, sign in with rootcard or start the breach check. Without it,
