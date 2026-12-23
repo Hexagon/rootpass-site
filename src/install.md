@@ -1,7 +1,7 @@
 ---
 title: "Install"
 nav_order: 1
-description: "Install rootpass from the Chrome Web Store or a GitHub release, the Android APK, and check downloads with SHA256SUMS."
+description: "Install rootpass from the Chrome Web Store or a GitHub release, in Firefox, the Android APK, and check downloads with SHA256SUMS."
 ---
 
 # Install
@@ -15,7 +15,9 @@ browser extension, the Android app and a `SHA256SUMS` file. The release notes sa
 
 ## Browser extension
 
-rootpass runs in Chrome and Edge (Manifest V3).
+rootpass runs in Chrome, Edge and Firefox (Manifest V3).
+
+### Chrome and Edge
 
 **From the Chrome Web Store.** Install
 [rootpass](https://chromewebstore.google.com/detail/rootpass/acopaaadbgidpgfkfaneiiplmgnmlbnb) and it updates itself.
@@ -29,7 +31,24 @@ same extension ID as the store version (`acopaaadbgidpgfkfaneiiplmgnmlbnb`), so 
 A build from before 0.3.0 had another ID: remove it and [join again as a device](/guide/devices/) after an export, or
 with your [emergency kit](/guide/backup/) at hand.
 
-Then open rootpass from the toolbar and [set it up](/guide/).
+### Firefox
+
+rootpass runs in Firefox 153 or later on the desktop, also ESR. Firefox installs only add-ons that Mozilla has signed,
+and rootpass is not on addons.mozilla.org yet. Until it is, you can load it to try it out:
+
+1. Download `rootpass-firefox-<version>.zip` from the newest [release](https://github.com/rootcard/rootpass/releases)
+   and unzip it.
+2. Open `about:debugging#/runtime/this-firefox`, choose *Load Temporary Add-on* and pick `manifest.json` in the folder.
+
+Firefox removes an add-on loaded this way, and may remove its data, when it closes. Do not let it be your only device.
+
+You need a passkey: Windows Hello, macOS 15 or later, or a security key. On Linux, Firefox supports security keys only.
+Firefox asks for your consent when you first turn on sync, sign in with rootcard or start the breach check. Without it,
+rootpass sends nothing.
+
+### After installing
+
+Open rootpass from the toolbar and [set it up](/guide/).
 
 ## Android
 
@@ -62,7 +81,7 @@ sha256sum --check --ignore-missing SHA256SUMS
 
 Builds of every change to `main` come from CI, before they are released: open the newest successful run under
 [Actions → CI](https://github.com/rootcard/rootpass/actions/workflows/ci.yml) and download the artifact
-`rootpass-extension` or `rootpass-android-release`. They are for testing changes, not for daily use.
+`rootpass-extension`, `rootpass-extension-firefox` or `rootpass-android-release`. They are for testing changes, not for daily use.
 
 ## Build it yourself
 

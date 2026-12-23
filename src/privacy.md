@@ -6,8 +6,8 @@ description: "What the rootpass browser extension and Android app store, what th
 
 # Privacy policy
 
-This policy covers the rootpass clients: the extension for Chrome and Edge, and the Android app. Last changed
-22 December 2026.
+This policy covers the rootpass clients: the extension for Chrome, Edge and Firefox, and the Android app.
+Last changed 23 December 2026.
 
 **In short:** your vault is encrypted on your device. The clients contain no analytics, ads, trackers or crash
 reporting. They contact only the services listed below, and only for what is described there.
@@ -33,6 +33,9 @@ backup.
 | **Your other devices** | Only with direct sync | Encrypted vault data, straight between the devices. They see each other's network address, and a relay (TURN) server your sync server points to may carry the encrypted traffic |
 | **Have I Been Pwned** (`api.pwnedpasswords.com`) | Only when you start the breach check | The first five characters of a SHA-1 hash of each password. Not the password, the username or the site |
 | **Websites that an Android app names as its own** | On Android, when that app shows a form you could fill in with rootpass | A request for the site's public `assetlinks.json` file, to check that the app belongs to the site |
+
+In Firefox, the browser asks for your consent before rootpass sends anything to the first four, and nothing is sent
+without it. You can take it back under **Add-ons → Rootpass → Permissions and data**.
 
 As with any connection, whoever is contacted sees your network (IP) address. rootpass sells no data and shares none for
 advertising.
@@ -70,7 +73,7 @@ including its Limited Use requirements.
 ## Delete your data
 
 - **On a device:** remove the extension, or uninstall the app. That deletes everything rootpass keeps on it. A
-  passkey made for the extension stays where your passkeys are kept until you delete it there. Export your vault first
+  passkey made for the extension (in Firefox under the name `passkey.rootpass.56k.guru`, where there is no website) stays where your passkeys are kept until you delete it there. Export your vault first
   if it is your only copy.
 - **On the sync server:** open **Sync** in rootpass, turn sync off and choose **Delete everything on the server**. It
   deletes the encrypted vault, the devices and the registration at once. If you no longer have a device with

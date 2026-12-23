@@ -2,7 +2,7 @@
 title: "Autofill"
 nav_order: 4
 parent: "Guide"
-description: "Autofill logins, cards, identities and one-time codes with rootpass in Chrome, Edge and Android."
+description: "Autofill logins, cards, identities and one-time codes with rootpass in Chrome, Edge, Firefox and Android."
 ---
 
 # Autofill
