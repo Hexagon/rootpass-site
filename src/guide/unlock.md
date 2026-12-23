@@ -15,7 +15,8 @@ password, and the second half from the device's own authenticator. Neither half 
 Everyday mode is the default. After the first unlock, the device keeps the first half encrypted under the second, so a
 daily unlock is just the device's authenticator:
 
-- **Extension:** your passkey (WebAuthn with the PRF extension), for example Windows Hello, Touch ID or a security key.
+- **Extension:** your passkey (WebAuthn with the PRF extension), for example Windows Hello, Touch ID or a security key. In
+  Firefox on Linux, only a security key works.
 - **Android:** biometrics or the screen lock, through a key in the Android Keystore that cannot leave the phone.
 
 rootpass still asks for your rootcard password or master password again:
@@ -31,8 +32,9 @@ password. You choose strict mode for each device when you set it up.
 
 ## Locking
 
-rootpass locks when you ask it to, after a time without use and when the screen locks. The locked screen says when and
-why it last locked.
+rootpass locks when you ask it to, after a time without use and when the screen locks. Firefox does not tell
+extensions about the screen lock, so there rootpass locks when the computer has not been used for two minutes, and after
+sleep. The locked screen says when and why it last locked.
 
 ## Details
 

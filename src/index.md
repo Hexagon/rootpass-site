@@ -2,7 +2,7 @@
 title: "Overview"
 nav_order: 0
 seo_title: "rootpass: open-source end-to-end encrypted password manager"
-description: "Free, open-source, end-to-end encrypted password manager for Chrome, Edge and Android. Unlock with a master password or rootcard; sync is optional and self-hostable."
+description: "Free, open-source, end-to-end encrypted password manager for Chrome, Edge, Firefox and Android. Unlock with a master password or rootcard; sync is optional and self-hostable."
 metas:
   title: =seo_title
 ---
@@ -11,7 +11,7 @@ metas:
 
 <img class="hero-icon" src="/assets/rootpass.png" width="96" height="96" alt="rootpass icon">
 
-<p class="lead">An end-to-end encrypted password manager, unlocked with a master password or your <a href="https://github.com/rootcard/rootcard">rootcard</a> identity. For Chrome, Edge and Android, with an optional sync server that only ever sees ciphertext. Free and open source; no server is needed on one device, and you can <a href="/guide/server/">run your own</a>.</p>
+<p class="lead">An end-to-end encrypted password manager, unlocked with a master password or your <a href="https://github.com/rootcard/rootcard">rootcard</a> identity. For Chrome, Edge, Firefox and Android, with an optional sync server that only ever sees ciphertext. Free and open source; no server is needed on one device, and you can <a href="/guide/server/">run your own</a>.</p>
 
 <p class="links"><a href="/install/">Install</a> <a href="/guide/">Guide</a> <a href="/security/">Security</a> <a href="/compare/">Compared</a> <a href="https://github.com/rootcard/rootpass">Source code</a></p>
 
@@ -59,6 +59,6 @@ Sharing, secure links, attachments and passkeys come later; the roadmap is the
 
 | Client | Platform | Everyday unlock | Get it |
 |---|---|---|---|
-| Browser extension | Chrome and Edge (Manifest V3) | Passkey (WebAuthn PRF) | [Install](/install/#browser-extension) |
+| Browser extension | Chrome, Edge and Firefox (Manifest V3) | Passkey (WebAuthn PRF) | [Install](/install/#browser-extension) |
 | Android app | Android 11 or later | Biometrics or screen lock (Keystore) | [Install](/install/#android) |
 | Sync server `rootpassd` | Linux, behind a TLS proxy | n/a | [Own server](/guide/server/) |
