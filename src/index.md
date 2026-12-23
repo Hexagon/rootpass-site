@@ -1,9 +1,10 @@
 ---
 title: "Overview"
 nav_order: 0
+seo_title: "rootpass: open-source end-to-end encrypted password manager"
 description: "Free, open-source, end-to-end encrypted password manager for Chrome, Edge and Android. Unlock with a master password or rootcard; sync is optional and self-hostable."
 metas:
-  title: "rootpass: open-source end-to-end encrypted password manager"
+  title: =seo_title
 ---
 
 # rootpass

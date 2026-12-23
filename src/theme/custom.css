@@ -1,0 +1,9 @@
+/* Additions to ombryt's docs theme, which loads this file last: rootpass's colors and the intro links on the overview. */
+:root { --accent: #1f3a5f; }
+@media (prefers-color-scheme: dark) { :root { --accent: #8fb3e3; } }
+
+.lead { font-size: 1.2rem; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.links a { border: 1px solid var(--line); border-radius: var(--radius-small); padding: 0.3rem 0.75rem; text-decoration: none; }
+.hero-icon { float: right; margin: 0 0 1rem 1.5rem; border-radius: 22%; }
+img { max-width: 100%; height: auto; }
