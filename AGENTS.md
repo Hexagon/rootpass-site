@@ -95,7 +95,7 @@ scripts/upstream.sh          # what changed in rootcard/rootpass since last sync
   fragment. Links into the repository go to `blob/main/...`, with the section anchor where there is one.
 - Callouts are GitHub alerts: a block quote starting with `> [!NOTE]` or `> [!WARNING]`.
 - The layout is ombryt's `docs` theme. Additions are in `src/_includes/head.html`, `src/_includes/footer.html` and
-  `src/assets/rootpass.css`; the icon is `src/favicon.svg`. Files in `src/` that are not Markdown are copied as they
+  `src/theme/custom.css`; the icon is `src/favicon.svg`. Files in `src/` that are not Markdown are copied as they
   are; names starting with `_` are skipped. The build also writes `search.json`, `sitemap.xml`,
   `robots.txt`, `llms.txt` and a Markdown copy of every page. Keep no copies of the theme's own templates or CSS here.
 - Language: English, plain words, short sentences, as in the rootpass repository.
