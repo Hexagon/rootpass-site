@@ -14,11 +14,11 @@ whole: it also fills on parts of the site you never signed in to.
 
 ## Browser extension
 
-- **Fill:** open rootpass from the toolbar on the login page and pick the login, or use the keyboard shortcut. Logins
-  are filled in the page itself, or in a frame of the same origin.
+- **Fill:** open rootpass from the toolbar on the login page and pick the login, or use the keyboard shortcut. If
+  rootpass is locked, choose **Unlock** first. Logins are filled in the page itself, or in a frame of the same origin.
 - **One-time codes:** a login with a one-time code fills it into the page's code field.
 - **Cards and identities** fill into fields the page marks for them.
-- **Save:** after you sign in with a password rootpass does not know, open rootpass and choose **Save login**.
+- **Save:** after you type a password rootpass does not know, open rootpass and choose **Save login from this page**.
 
 ## Android
 
