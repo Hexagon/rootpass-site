@@ -3,7 +3,7 @@ title: "Run your own server"
 nav_title: "Own server"
 nav_order: 6
 parent: "Guide"
-description: "Self-host the rootpass sync server rootpassd: one Rust binary behind a TLS proxy that only stores ciphertext. Optional: rootpass also works without a server."
+description: "Self-host the rootpass sync server rootpassd: with Docker Compose or as a single binary. It only stores ciphertext. Optional: rootpass also works without a server."
 ---
 
 # Run your own server
@@ -13,22 +13,37 @@ data and the metadata (when you sync, how large your vault is) stay on a machine
 
 ## What it takes
 
-- A Linux machine that your devices can reach over HTTPS, with a domain name.
-- `rootpassd`, a single Rust binary: `cargo install rootpass-server`, or build it from the repository.
-- A TLS proxy in front of it, such as Caddy or nginx. `rootpassd` speaks plain HTTP on a local port only.
+- A Linux machine (x86_64 or arm64) that your devices can reach over HTTPS, with a domain name.
+- Docker with Compose 2.24 or later, or a TLS proxy such as Caddy or nginx that you set up yourself.
 - Optionally a STUN/TURN server, so that [direct sync](/guide/sync/) also works between different networks.
 
-`rootpassd` keeps one file per identity and needs no database. If anyone can reach the server, also set limits for the
-whole server. At a limit it takes nothing that needs more room, but keeps what it holds, and you can raise the limits
-later.
+## Install with Docker
+
+Nothing has to be built. The compose file runs `rootpassd` and Caddy, which gets the TLS certificate. Point your domain
+to the machine, leave ports 80 and 443 free for it, and run:
+
+```bash
+mkdir rootpass && cd rootpass
+curl -fLo compose.yaml https://github.com/rootcard/rootpass/releases/latest/download/compose.yaml
+echo 'ROOTPASS_DOMAIN=pass.example.org' > .env      # your domain
+docker compose up -d
+```
+
+If you already have a TLS proxy, you can run only the image, `ghcr.io/rootcard/rootpassd`. Without Docker, download the
+binary for Linux from the [latest release](https://github.com/rootcard/rootpass/releases/latest). The repository's
+[docs/DEPLOYING.md](https://github.com/rootcard/rootpass/blob/main/docs/DEPLOYING.md) is the guide to both, and to every
+setting, upgrades, backup and the checks after an installation.
+
+## Good to know
+
+`rootpassd` keeps one file per identity and needs no database. Back its data up. If anyone can reach the server, it
+needs limits for the whole server; the compose file sets them, otherwise you do. At a limit it takes nothing that
+needs more room, but keeps what it holds, and you can raise the limits later.
 
 You decide whether the server accepts people who use a master password, a rootcard identity or both. Both are on by
 default, and you can turn off one of them (`ROOTPASSD_PASSWORD_ACCOUNTS=0` or `ROOTPASSD_ROOTCARD_ACCOUNTS=0`). In
 version 0.6.2 and earlier, master passwords are off until you set `ROOTPASSD_PASSWORD_ACCOUNTS=1`. The clients
 preselect a master password, so you probably want them on.
-
-The repository's [docs/DEPLOYING.md](https://github.com/rootcard/rootpass/blob/main/docs/DEPLOYING.md) is the guide:
-the systemd service, every setting, the proxy, quotas and the checks after a deploy.
 
 ## Use it
 
