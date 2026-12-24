@@ -24,6 +24,12 @@ rootpass still asks for your rootcard password or master password again:
 - every 30 days. You can choose a shorter interval, never a longer one;
 - when your rootcard identity has moved to a new rootcard instance.
 
+## Unlock from the toolbar
+
+When rootpass is locked, choose **Unlock** in the toolbar popup. rootpass then lists what fits the page you are on, so
+you can go straight on to [filling it](/guide/autofill/). In Chrome and Edge the popup itself asks for the passkey. In
+Firefox, and when rootpass needs your password or has to sync first, a small window opens instead.
+
 ## Strict mode
 
 In strict mode the device keeps nothing of the first half: every unlock asks for your rootcard password (or master

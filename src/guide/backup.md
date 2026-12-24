@@ -17,7 +17,10 @@ device half of the key when every device is lost:
 - with a master password, the kit and the master password together open everything. The kit also states your
   account id.
 
-The kit alone opens nothing. Keep it on paper or offline, away from your rootcard recovery card and from anything that
+Write it down, or choose **Print** in the extension, on a printer of your own. Do not save it as a file, since files get
+copied. The Android app does not print.
+
+The kit alone opens nothing. Keep it on paper, away from your rootcard recovery card and from anything that
 holds your master password, and never write the password on it.
 
 If a kit may have been seen by someone else, make a **new emergency kit** under the settings. The vault then gets a

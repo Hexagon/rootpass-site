@@ -15,8 +15,8 @@ Your vault is always kept, encrypted, on each device, and works offline. How dev
 | **Direct** | No vault. The server only introduces your devices; they sync with each other over an encrypted WebRTC connection while both are unlocked | Keeping no copy on any server |
 | **Server copy** (default with a server) | An encrypted copy of your vault, which it cannot read | Devices that are rarely unlocked at the same time; recovery with the kit without an export file |
 
-You choose when you set up a new rootpass, where **Only on this device** is preselected, and at any time under
-**Sync**: **Only on this device**, or **Sync with a server** and its address. With a server, the
+A new rootpass is only on its device unless you turn on **Sync with a server** at setup. You can change it at any time
+under **Sync**: **Only on this device**, or **Sync with a server** and its address. With a server, the
 checkbox **Keep an encrypted copy of the stores on the server** picks between a server copy (ticked) and direct sync;
 it applies to every device. Clearing the box deletes the server's copy first; ticking it again uploads it. When two
 devices change the same item, the later change wins and the other is kept as a visibly marked conflict copy until you
