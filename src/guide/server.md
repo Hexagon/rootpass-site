@@ -32,11 +32,28 @@ docker compose up -d
 If you already have a TLS proxy, you can run only the image, `ghcr.io/rootcard/rootpassd`. Without Docker, download the
 binary for Linux from the [latest release](https://github.com/rootcard/rootpass/releases/latest). The repository's
 [docs/DEPLOYING.md](https://github.com/rootcard/rootpass/blob/main/docs/DEPLOYING.md) is the guide to both, and to every
-setting, upgrades, backup and the checks after an installation.
+setting, upgrades and the checks after an installation.
+
+## Keep the data
+
+With the compose file, everything the server stores is in the Docker volume `rootpass_data`. It stays when you restart,
+upgrade or run `docker compose down`. `docker compose down -v` deletes it, so leave out `-v`.
+
+If you run only the image, always mount something at `/data`, for example with `-v rootpassd:/data`. Without it, the
+server starts empty the next time you make the container.
+
+Make a backup now and then, and keep it on another machine. The server can run meanwhile:
+
+```bash
+docker compose cp rootpassd:/data "backup-$(date +%F)"
+```
+
+To restore it, or to keep the data in a folder of your own, see
+[Where Docker keeps the data](https://github.com/rootcard/rootpass/blob/main/docs/DEPLOYING.md#where-docker-keeps-the-data).
 
 ## Good to know
 
-`rootpassd` keeps one file per identity and needs no database. Back its data up. If anyone can reach the server, it
+`rootpassd` keeps one file per identity and needs no database. If anyone can reach the server, it
 needs limits for the whole server; the compose file sets them, otherwise you do. At a limit it takes nothing that
 needs more room, but keeps what it holds, and you can raise the limits later.
 
