@@ -35,14 +35,16 @@ password the next time you unlock them.
 1. [Install](/install/) the extension or the Android app and open it.
 2. Choose **Start a new rootpass** and the first half (above): type a master password twice, or pick rootcard and sign
    in.
-3. Choose where your passwords are kept. **Only on this device** is preselected, and you can turn on sync later. With
-   **Sync with a server** you type the address of the server you choose; none is preset. See [Sync](/guide/sync/).
-4. Name the device, or keep the suggested name.
+3. Your passwords stay on this device unless you turn on **Sync with a server** and type the address of the server you
+   choose; none is preset. You can also turn it on later. See [Sync](/guide/sync/).
+4. Under **More options** you can name the device and choose [strict mode](/guide/unlock/#strict-mode). Then choose
+   **Create Rootpass**.
 5. The device asks for its own authenticator: a passkey in the browser, or biometrics or the screen lock on Android.
    This is the second half of the key, and it never leaves the device.
-6. Save your **emergency kit**. It is shown once. With rootcard you retype two of its groups to show it is saved;
+6. Write down your **emergency kit**, or print it from the extension. It is shown once. With rootcard you retype two of its groups to show it is saved;
    with a master password you confirm that you saved it, together with the account id printed on it. Keep it apart
    from your rootcard recovery card, or from anything that holds your master password.
+7. Choose **Open Rootpass**.
 
 Then add your passwords, or [import](/guide/backup/#import) them from another password manager.
 

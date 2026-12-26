@@ -13,12 +13,14 @@ metas:
 
 <p class="lead">An end-to-end encrypted password manager, unlocked with a master password or your <a href="https://github.com/rootcard/rootcard">rootcard</a> identity. For Chrome, Edge, Firefox and Android, with an optional sync server that only ever sees ciphertext. Free and open source; no server is needed on one device, and you can <a href="/guide/server/">run your own</a>.</p>
 
-<p class="links"><a href="/install/">Install</a> <a href="/guide/">Guide</a> <a href="/security/">Security</a> <a href="/compare/">Compared</a> <a href="https://github.com/rootcard/rootpass">Source code</a></p>
+<p class="links"><a href="/install/">Install</a> <a href="https://chromewebstore.google.com/detail/rootpass/acopaaadbgidpgfkfaneiiplmgnmlbnb">Chrome Web Store</a> <a href="https://play.google.com/apps/testing/guru.k56.rootpass">Google Play (testers)</a> <a href="/guide/">Guide</a> <a href="/security/">Security</a> <a href="/compare/">Compared</a> <a href="https://github.com/rootcard/rootpass">Source code</a></p>
 
 > [!IMPORTANT]
 > **Android testers wanted.** Rootpass is in closed testing on Google Play, and we need testers for at least 14 days.
 > Email the Google account you use in Google Play, and your country, to
-> [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Rootpass%20tester) to be included.
+> [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Rootpass%20tester) to be included. Once you are on the list,
+> [join the test on Google Play](https://play.google.com/apps/testing/guru.k56.rootpass) with that account;
+> the link works for listed testers only.
 > Please keep a separate backup of your passwords.
 
 > [!WARNING]
@@ -60,5 +62,5 @@ Sharing, secure links, attachments and passkeys come later; the roadmap is the
 | Client | Platform | Everyday unlock | Get it |
 |---|---|---|---|
 | Browser extension | Chrome, Edge and Firefox (Manifest V3) | Passkey (WebAuthn PRF) | [Install](/install/#browser-extension) |
-| Android app | Android 11 or later | Biometrics or screen lock (Keystore) | [Install](/install/#android) |
+| Android app | Android 11 or later | Biometrics or screen lock (Keystore) | [Install](/install/#android), [Google Play](https://play.google.com/apps/testing/guru.k56.rootpass) (testers) |
 | Sync server `rootpassd` | Linux, behind a TLS proxy | n/a | [Own server](/guide/server/) |

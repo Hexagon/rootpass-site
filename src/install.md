@@ -1,7 +1,7 @@
 ---
 title: "Install"
 nav_order: 1
-description: "Install rootpass from the Chrome Web Store, Firefox Add-ons or a GitHub release, the Android APK, and check downloads with SHA256SUMS."
+description: "Install rootpass from the Chrome Web Store, Firefox Add-ons or a GitHub release, on Android from Google Play (testers) or the APK, and check downloads with SHA256SUMS."
 ---
 
 # Install
@@ -34,8 +34,8 @@ with your [emergency kit](/guide/backup/) at hand.
 ### Firefox
 
 rootpass runs in Firefox 153 or later on the desktop, also ESR. Install
-[Rootpass](https://addons.mozilla.org/firefox/addon/rootpass-password-manager/) from Firefox Add-ons and it updates
-itself. The store can be a few days behind the newest release while a version is in review. Other add-ons have similar
+[Rootpass Password Manager](https://addons.mozilla.org/firefox/addon/rootpass-password-manager/) from Firefox Add-ons
+and it updates itself. The store can be a few days behind the newest release while a version is in review. Other add-ons have similar
 names: ours is by Hexagon.
 
 You need a passkey: Windows Hello, macOS 15 or later, or a security key. On Linux, Firefox supports security keys only.
@@ -53,8 +53,16 @@ rootpass runs on Android 11 or later.
 > [!IMPORTANT]
 > **Android testers wanted.** Rootpass is in closed testing on Google Play, and we need testers for at least 14 days.
 > Email the Google account you use in Google Play, and your country, to
-> [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Rootpass%20tester) to be included.
+> [hexagon@56k.guru](mailto:hexagon@56k.guru?subject=Rootpass%20tester) to be included. Once you are on the list,
+> [join the test on Google Play](https://play.google.com/apps/testing/guru.k56.rootpass) with that account;
+> the link works for listed testers only.
 > Please keep a separate backup of your passwords.
+
+**From Google Play.** For listed testers only, until the closed test is over:
+[join the test](https://play.google.com/apps/testing/guru.k56.rootpass) with the Google account you signed up with, install
+rootpass from the link on that page and continue with step 2 below. Google Play updates it.
+
+**From a release.**
 
 1. Download `rootpass-<version>.apk` from the newest [release](https://github.com/rootcard/rootpass/releases) on the
    phone, open it and allow installs from your browser or file manager when Android asks.
