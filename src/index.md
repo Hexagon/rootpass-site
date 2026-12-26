@@ -13,7 +13,13 @@ metas:
 
 <p class="lead">An end-to-end encrypted password manager, unlocked with a master password or your <a href="https://github.com/rootcard/rootcard">rootcard</a> identity. For Chrome, Edge, Firefox and Android, with an optional sync server that only ever sees ciphertext. Free and open source; no server is needed on one device, and you can <a href="/guide/server/">run your own</a>.</p>
 
-<p class="links"><a href="/install/">Install</a> <a href="https://chromewebstore.google.com/detail/rootpass/acopaaadbgidpgfkfaneiiplmgnmlbnb">Chrome Web Store</a> <a href="https://play.google.com/apps/testing/guru.k56.rootpass">Google Play (testers)</a> <a href="/guide/">Guide</a> <a href="/security/">Security</a> <a href="/compare/">Compared</a> <a href="https://github.com/rootcard/rootpass">Source code</a></p>
+<p class="stores">
+<a href="https://chromewebstore.google.com/detail/rootpass/acopaaadbgidpgfkfaneiiplmgnmlbnb"><strong>Chrome Web Store</strong> <span>Chrome and Edge</span></a>
+<a href="https://addons.mozilla.org/firefox/addon/rootpass-password-manager/"><strong>Firefox Add-ons</strong> <span>Firefox 153 or later</span></a>
+<a class="test" href="/install/#android"><strong>Google Play</strong> <span>Android, testers only</span></a>
+</p>
+
+<p class="links"><a href="/install/">All downloads</a> <a href="/guide/">Guide</a> <a href="/security/">Security</a> <a href="/compare/">Compared</a> <a href="https://github.com/rootcard/rootpass">Source code</a></p>
 
 > [!IMPORTANT]
 > **Android testers wanted.** Rootpass is in closed testing on Google Play, and we need testers for at least 14 days.

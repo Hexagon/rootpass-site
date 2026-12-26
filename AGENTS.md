@@ -46,7 +46,7 @@ Rules for the site:
 | Page | Content taken from |
 |---|---|
 | `src/index.md` | `README.md` (how it works, features, review status), `docs/assets/how-it-works.png` (copied to `src/assets/`), `docs/FEATURES.md` (feature summary only) |
-| `src/install.md` | `README.md` (install a test build), `docs/ANDROID.md`, `docs/RELEASING.md`, `docs/releases/` (file names), the Chrome Web Store listing |
+| `src/install.md` | `README.md` (install a test build), `docs/ANDROID.md`, `docs/RELEASING.md`, `docs/releases/` (file names), the Chrome Web Store and Firefox Add-ons listings |
 | `src/guide/index.md` | SPEC §3, §3.1, §5, `apps/*/` setup screens (button names) |
 | `src/guide/unlock.md` | SPEC §4, §8 (UNL-1 to UNL-3), CLI-3 |
 | `src/guide/devices.md` | SPEC §9, §10 |

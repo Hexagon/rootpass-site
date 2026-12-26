@@ -35,8 +35,8 @@ with your [emergency kit](/guide/backup/) at hand.
 
 rootpass runs in Firefox 153 or later on the desktop, also ESR. Install
 [Rootpass Password Manager](https://addons.mozilla.org/firefox/addon/rootpass-password-manager/) from Firefox Add-ons
-and it updates itself. The store can be a few days behind the newest release while a version is in review. Other add-ons have similar
-names: ours is by Hexagon.
+and it updates itself. The store can be a few days behind the newest release while a version is in review. Other add-ons
+have similar names: ours is by Hexagon.
 
 You need a passkey: Windows Hello, macOS 15 or later, or a security key. On Linux, Firefox supports security keys only.
 Firefox asks for your consent when you first turn on sync, sign in with rootcard or start the breach check. Without it,
