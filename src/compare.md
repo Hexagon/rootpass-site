@@ -17,8 +17,8 @@ encrypted on your devices, fills them in, and syncs them. Where it differs:
   [Unlocking](/guide/unlock/).
 - **Sync is optional, and the server is yours to choose.** Use one device only, let your devices sync directly with
   each other, or keep an encrypted copy on a server you choose, such as [your own](/guide/server/). The server only ever sees ciphertext.
-- **Moving in is easy.** rootpass imports from Bitwarden, Proton Pass, KeePassXC, KeePass, Chrome, Edge and Firefox,
-  and exports to Bitwarden JSON or CSV if you leave. See [Backup and recovery](/guide/backup/).
+- **Moving in is easy.** rootpass imports from Bitwarden, Proton Pass, 1Password, Apple Passwords, KeePassXC, KeePass,
+  Chrome, Edge and Firefox, and exports to Bitwarden JSON or CSV if you leave. See [Backup and recovery](/guide/backup/).
 
 ## What it does not have yet
 

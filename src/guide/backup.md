@@ -3,7 +3,7 @@ title: "Backup and recovery"
 nav_title: "Backup"
 nav_order: 5
 parent: "Guide"
-description: "Back up rootpass with encrypted export files and the emergency kit; import from Bitwarden, Proton Pass, KeePass and browsers."
+description: "Back up rootpass with encrypted export files and the emergency kit; import from Bitwarden, Proton Pass, 1Password, Apple Passwords, KeePass and browsers."
 ---
 
 # Backup and recovery
@@ -45,8 +45,9 @@ new key, and the old kit stops working for anything written afterwards.
 
 ## Import
 
-rootpass imports from Bitwarden, Proton Pass, KeePassXC, KeePass, Chrome, Edge and Firefox, and restores items from a
-rootpass export file. Delete the exported file from the other password manager when you are done.
+rootpass imports from Bitwarden, Proton Pass, 1Password, Apple Passwords, KeePassXC, KeePass, Chrome, Edge and
+Firefox, and restores items from a rootpass export file. Delete the exported file from the other password manager
+when you are done.
 
 ## Details
 
