@@ -53,7 +53,7 @@ metas:
 
 Logins (with several addresses each), notes, cards, identities, SSH keys and PKI keys with certificates. Autofill of
 logins, cards, identities and one-time codes; one-time codes (TOTP); a password generator; password health (weak,
-reused and old passwords, and a breach check you start yourself); folders; several stores, each with its own items; import from Bitwarden, Proton Pass, KeePassXC, KeePass, Chrome, Edge and Firefox;
+reused and old passwords, and a breach check you start yourself); folders; several stores, each with its own items; import from Bitwarden, Proton Pass, 1Password, Apple Passwords, KeePassXC, KeePass, Chrome, Edge and Firefox;
 encrypted export, and unencrypted export to Bitwarden JSON or CSV.
 
 Both clients have the same features, except where a platform has no use for one. The repository's
